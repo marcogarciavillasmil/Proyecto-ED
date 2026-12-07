@@ -1,0 +1,37 @@
+operacion,n,teorica_entrega2,teorica_final,entrega2_ns,final_ns,veces_mas_rapida
+registrar,1000,O(log n),O(1),8485.1,6815.9,1.24
+registrar,10000,O(log n),O(1),9234.6,6745.6,1.37
+registrar,100000,O(log n),O(1),8748.6,6810.0,1.28
+registrar,1000000,O(log n),O(1),12100.1,12772.2,0.95
+buscar,1000,O(log n),O(1),105.4,10.2,10.31
+buscar,10000,O(log n),O(1),244.8,16.9,14.51
+buscar,100000,O(log n),O(1),366.0,48.2,7.59
+buscar,1000000,O(log n),O(1),1333.1,110.9,12.02
+eliminar,1000,O(log n),O(1),5268.3,4455.9,1.18
+eliminar,10000,O(log n),O(1),5173.8,6644.7,0.78
+eliminar,100000,O(log n),O(1),5145.2,5568.2,0.92
+eliminar,1000000,O(log n),O(1),7848.4,7858.0,1.00
+comunidades,1000,O(n log n),O(n log n),269252.0,152654.0,1.76
+comunidades,10000,O(n log n),O(n log n),4809817.2,2440565.2,1.97
+comunidades,100000,O(n log n),O(n log n),81132253.0,38392383.0,2.11
+comunidades,1000000,O(n log n),O(n log n),1765041265.0,683571068.0,2.58
+conexion_promedio,1000,-,-,1089.8,1667.3,0.65
+conexion_promedio,10000,-,-,1245.9,1956.6,0.64
+conexion_promedio,100000,-,-,1690.1,1612.9,1.05
+conexion_promedio,1000000,-,-,1630.4,2380.8,0.68
+conexion_peor_caso,1000,O(n+m),O(i α(n)),65131.3,83.7,778.15
+conexion_peor_caso,10000,O(n+m),O(i α(n)),1098940.4,26.6,41313.55
+conexion_peor_caso,100000,O(n+m),O(i α(n)),25719113.0,71.0,362241.03
+conexion_peor_caso,1000000,O(n+m),O(i α(n)),293405520.0,91.0,3224236.48
+ranking,1000,O(d),O(d),442.6,425.4,1.04
+ranking,10000,O(d),O(d),359.7,339.8,1.06
+ranking,100000,O(d),O(d),354.4,332.0,1.07
+ranking,1000000,O(d),O(d),409.1,709.9,0.58
+misma_comunidad,1000,O(n+m),O(α(n)),17048.9,25.7,662.61
+misma_comunidad,10000,O(n+m),O(α(n)),211347.4,38.5,5488.12
+misma_comunidad,100000,O(n+m),O(α(n)),7529053.0,152.3,49422.69
+misma_comunidad,1000000,O(n+m),O(α(n)),92907255.0,473.7,196147.56
+listar_por_id,1000,O(n),O(n log n),10831.8,208078.5,0.05
+listar_por_id,10000,O(n),O(n log n),171037.0,2834441.0,0.06
+listar_por_id,100000,O(n),O(n log n),3268592.0,52893898.0,0.06
+listar_por_id,1000000,O(n),O(n log n),39851253.0,1099186659.0,0.04
